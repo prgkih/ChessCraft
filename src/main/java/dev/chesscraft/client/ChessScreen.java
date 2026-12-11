@@ -1,15 +1,16 @@
 package dev.chesscraft.client;
 
 import dev.chesscraft.ChessCraft;
-import net.fabricmc.fabric.api.networking.v1.ClientPlayNetworking;
+import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
+import net.fabricmc.fabric.api.networking.v1.PacketByteBufs;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.entity.LivingEntity;
 import net.minecraft.network.PacketByteBuf;
-import net.minecraft.network.PacketByteBufs;
 import net.minecraft.text.Text;
 import net.minecraft.util.math.MathHelper;
+
 import java.util.List;
 
 public class ChessScreen extends Screen {
