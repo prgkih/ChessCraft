@@ -2,6 +2,7 @@
  "schemaVersion":1,"id":"chesscraft","version":"${version}","name":"ChessCraft",
  "description":"Challenge Minecraft creatures to timed chess matches.",
  "authors":["ChessCraft"],"license":"MIT","environment":"*",
- "entrypoints":{"main":["dev.chesscraft.ChessCraft"],"client":["dev.chesscraft.client.ChessCraftClient"]},\n "mixins":["chesscraft.mixins.json"],
+ "entrypoints":{"main":["dev.chesscraft.ChessCraft"],"client":["dev.chesscraft.client.ChessCraftClient"]},
+ "mixins":["chesscraft.mixins.json"],
  "depends":{"fabricloader":">=0.15.0","minecraft":"1.20.1","java":">=17","fabric-api":"*"}
 }
